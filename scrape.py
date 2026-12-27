@@ -1,11 +1,14 @@
-# scraper-python.py
-# To run this script, paste `python scraper-python.py` in the terminal
+'''
+Scrape residential addresses from somerville.gov
+Write street addresses to addresses/{street_name}.txt
+'''
 
 import requests
 from bs4 import BeautifulSoup
 
 BASE_URL = "https://gis.vgsi.com/somervillema/"
 
+# get street links grouped by first letter
 def get_letter_links():
     url = 'https://gis.vgsi.com/somervillema/Streets.aspx?'
     response = requests.get(url)

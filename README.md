@@ -1,6 +1,6 @@
 # A colorful computational experiment
 
-Apparently, the world is losing color. But you wouldn't know it walking around my neighborhood in Somerville, MA, where every other house is colorfully painted. 
+Apparently, the world is losing color. But you wouldn't know it walking around my neighborhood in Somerville, MA, where it seems like every other house is colorfully painted. 
 
 Here's an experiment in counting colors on Somerville houses. 
 

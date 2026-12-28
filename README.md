@@ -19,7 +19,7 @@ With houses finally separated from their backgrounds, I use K-means clustering t
 
 Here are a few examples of the extracted colors:
 
-<img src="palette-examples.png" alt="house color palette examples" width="500">
+<img src="palette-examples.png" alt="house color palette examples" width="700">
 
 ### Counting colors 
 

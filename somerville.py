@@ -2,18 +2,13 @@ import requests
 import numpy as np
 from dotenv import load_dotenv
 import os
-from sklearn.cluster import KMeans
-from collections import Counter
-import cv2 
 from pathlib import Path
 import csv
-from pathlib import Path
-
 
 load_dotenv()
 API_KEY = os.getenv("API_KEY")
 
-# Define the API endpoint URL
+# Define API endpoint URL
 url =  f"https://maps.googleapis.com/maps/api/streetview"
 params = {
     "size": "600x400",

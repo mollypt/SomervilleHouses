@@ -8,7 +8,7 @@ I wondered, could we measure Somerville's colorfulness? Here's my attempt:
 I scraped residential addresses from [Somerville.gov](https://www.somervillema.gov/) and used these addresses to query the Google Maps API for street-level images. 
 
 ### 2. Identifying houses in images
-Street-level images, of course, contain scenery around the houses, so color extraction doesn't work. To identify the pixels specifically composing a house, I use two computer vision models:
+Street-level images, of course, contain scenery around the houses, so color extraction doesn't work. To identify the pixels specifically composing a house, I use a computer vision pipeline:
 
 1. [DINO](https://ai.meta.com/research/dinov3/), an object detection model, draws bounding boxes around houses (**left column**).
 2. Then, [SAM](https://docs.ultralytics.com/models/sam), an instance segmentation model, uses the bounding boxes to distinguish house pixels from other objects like trees and lamp posts (**right**).

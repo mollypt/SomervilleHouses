@@ -16,7 +16,7 @@ Street-level images, of course, contain scenery around the houses, so color extr
 <img src="cv-illustration.png" alt="illustrations of bounding boxes and instance segmentation" width="500">
 
 ### 3. K-means clustering in LAB space
-I use K-means clustering to extract the dominant colors across a house's pixels. (K-means simply identifies groups of pixels with similar color values.) I downweight the importance of each pixel's lightness channel so that the distance calculation emphasizes color, not subtle differences in lighting. I also filter out pixels with a low chroma (gray pixels).
+To extract the dominant colors across a house's pixels, I use K-means clustering, an algorithm that identifies groups of pixels with similar color values. I downweight the importance of each pixel's lightness channel so that the algorithm's distance calculation emphasizes color, not subtle differences in lighting. I also filter out pixels with a low chroma (gray pixels).
 
 Here are a few examples of the extracted colors:
 
